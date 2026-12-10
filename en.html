@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mushroom Quiz - Kinoko Naani? | A voice-answer mushroom quiz for kids</title>
+<meta name="description" content="Mushroom Quiz - Kinoko Naani? is a mushroom name-guessing quiz for kids for iPhone and iPad - answer by saying the name out loud. It includes a watercolor field guide to all 72 mushrooms, and teaches how to spot poisonous ones. Now on the App Store (free, no account needed). Available in English and Japanese.">
+<link rel="canonical" href="https://ymhrk719.github.io/kinoko-naani/en.html">
+<link rel="alternate" hreflang="ja" href="https://ymhrk719.github.io/kinoko-naani/">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Mushroom Quiz - Kinoko Naani? | A voice-answer mushroom quiz for kids">
+<meta property="og:description" content="Mushroom Quiz - Kinoko Naani? is a mushroom name-guessing quiz for kids for iPhone and iPad - answer by saying the name out loud. It includes a watercolor field guide to all 72 mushrooms, and teaches how to spot poisonous ones. Now on the App Store (free, no account needed). Available in English and Japanese.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ymhrk719.github.io/kinoko-naani/en.html">
+<meta property="og:image" content="https://ymhrk719.github.io/kinoko-naani/img/ogp-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mushroom Quiz - Kinoko Naani?","operatingSystem":"iOS","applicationCategory":"GameApplication","url":"https://ymhrk719.github.io/kinoko-naani/en.html","downloadUrl":"https://apps.apple.com/jp/app/id6837152148","inLanguage":["ja","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"Yamabuki Haruki"}}
+</script>
+<style>
+  :root{
+    --bg:#fff8ec;
+    --card:#ffffff;
+    --ink:#5d4126;
+    --ink-soft:#8a6a45;
+    --pink:#d94f6a;
+    --pink-soft:#fdeef1;
+    --gold:#d9a441;
+    --line:#f0ddba;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px;}
+  h2{
+    font-size:1.4rem;text-align:center;margin:0 0 1.1em;color:var(--ink);
+  }
+  h2::after{
+    content:"";display:block;width:56px;height:3px;border-radius:2px;
+    background:var(--gold);margin:.5em auto 0;opacity:.85;
+  }
+  section{padding:52px 0 8px;}
+  p{margin:0 0 1em;}
+
+  /* ---------- hero ---------- */
+  header.hero{
+    text-align:center;
+    padding:64px 0 0;
+    background:
+      radial-gradient(90% 120% at 50% 0%, #fffdf6 0%, var(--bg) 70%);
+  }
+  .hero .icon{
+    width:120px;height:120px;border-radius:26px;
+    box-shadow:0 8px 24px rgba(93,65,38,.18);
+  }
+  .hero h1{font-size:2.1rem;margin:.45em 0 .15em;letter-spacing:.04em;}
+  .hero .tag{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.4em;}
+  .stores{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 8px;}
+  .store-badge{display:block;height:54px;width:147px;}
+  .store{
+    display:inline-block;padding:10px 22px;border-radius:999px;
+    border:2px solid var(--line);background:var(--card);color:var(--ink-soft);
+    font-size:.95rem;font-weight:700;
+  }
+  .store.soon{opacity:.75;}
+  .hero .banner{
+    display:block;width:100%;max-width:880px;margin:28px auto 0;
+  }
+
+  /* ---------- features ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:20px 22px;
+  }
+  .card h3{margin:.1em 0 .5em;font-size:1.08rem;color:var(--pink);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+
+  /* ---------- screenshots ---------- */
+  .shots{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;
+  }
+  .shots img{
+    width:100%;border-radius:14px;border:1px solid var(--line);
+    box-shadow:0 4px 14px rgba(93,65,38,.10);display:block;
+  }
+  .shots figcaption{text-align:center;color:var(--ink-soft);font-size:.9rem;margin-top:6px;}
+  figure{margin:0;}
+
+  /* ---------- notes / footer ---------- */
+  .notes{
+    background:var(--pink-soft);border:1px dashed var(--gold);border-radius:14px;
+    padding:18px 22px;color:var(--ink-soft);font-size:.95rem;
+  }
+  footer{
+    text-align:center;color:var(--ink-soft);font-size:.9rem;
+    padding:44px 0 40px;margin-top:48px;border-top:1px solid var(--line);
+  }
+  footer a{color:var(--pink);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="img/icon.jpg" alt="Mushroom Quiz - Kinoko Naani? app icon">
+    <h1>Mushroom Quiz - Kinoko Naani?</h1>
+    <p class="tag">A mushroom name-guessing quiz you answer out loud.<br>With a watercolor field guide to all 72 mushrooms.</p>
+    <div class="stores">
+      <a class="badge-link" href="https://apps.apple.com/app/id6837152148"><img class="store-badge" src="img/badge-appstore-en.svg" alt="Download on the App Store" width="147" height="54"></a>
+      <!-- Replace with the Google Play link once live -->
+      <span class="store soon">Google Play: Coming soon</span>
+    </div>
+  </div>
+  <img class="banner" src="img/banner.jpg" alt="Mushrooms painted in watercolor">
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What is this app?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>A quiz you answer by voice</h3>
+        <p>When a mushroom illustration appears, say its name out loud to answer. Kids who cannot read yet can play too. When voice is not available, you can also answer by choosing from 3 options.</p>
+      </div>
+      <div class="card">
+        <h3>A field guide to all 72</h3>
+        <p>20 mushrooms you can buy at the supermarket and 52 forest mushrooms. Each watercolor illustration comes with facts about its color, size, where it grows, and more.</p>
+      </div>
+      <div class="card">
+        <h3>Learn about poisonous mushrooms</h3>
+        <p>Poisonous mushrooms carry a "Poison" stamp. Learning how to tell them apart also teaches the promise: forest mushrooms are for looking only.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <figure>
+        <img src="img/shot-quiz-en.jpg" alt="Quiz screen">
+        <figcaption>Answer by voice</figcaption>
+      </figure>
+      <figure>
+        <img src="img/shot-zukan-super-en.jpg" alt="Field guide - supermarket mushrooms">
+        <figcaption>Field guide: Supermarket</figcaption>
+      </figure>
+      <figure>
+        <img src="img/shot-zukan-mori-en.jpg" alt="Field guide - forest mushrooms">
+        <figcaption>Field guide: Forest</figcaption>
+      </figure>
+      <figure>
+        <img src="img/shot-detail-en.jpg" alt="Mushroom details">
+        <figcaption>Mushroom details</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>For parents</h2>
+    <div class="notes">
+      <p>- Made for preschool to early elementary school children. No account registration, and no external links or purchases inside the app.</p>
+      <p>- The only ads shown are child-directed banner ads.</p>
+      <p>- Mushroom illustrations are AI-drawn images based on real mushrooms. Forest mushrooms are for looking only - never eat them.</p>
+      <p style="margin:0">- Three difficulty levels. Available in English and Japanese.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="privacy-policy.html">Privacy Policy</a>　<a href="terms.html">Terms of Service</a>　<a href="index.html">日本語</a></p>
+    <p>© 2026 Yamabuki Haruki</p>
+  </div>
+</footer>
+
+</body>
+</html>
